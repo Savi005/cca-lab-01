@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CCA LAB SESSION 2802</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="SiteHeader">
+      <a href="./" class="Logo">CCA LAB</a>
+      <button class="IconButton" id="menuBtn">☰</button>
+
+      <nav id="nav" class="Nav">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#signup">Sign up</a>
+      </nav>
+    </header>
+
+    <main class="Page">
+      <!-- HERO -->
+      <section class="Hero">
+        <div class="Hero__Content">
+          <h1>Build Fast. Ship Clean.</h1>
+          <p>
+            Learn HTML, CSS and JavaScript fundamentals while building
+            beautiful and interactive user interfaces.
+          </p>
+
+          <div class="Hero__actions">
+            <a class="Btn Btn--primary" href="#signup">Get Started</a>
+            <a class="Btn Btn--ghost" href="#features">See Features</a>
+          </div>
+        </div>
+
+        <div class="Hero__card">
+          <div class="Stat">
+            <div class="Stat__value" id="liveUsers">128</div>
+            <div class="Stat__label">Active Users</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features">
+        <h2>Features</h2>
+        <p>Fast performance, clean structure and scalable architecture.</p>
+      </section>
+
+      <!-- PRICING -->
+      <section id="pricing">
+        <h2>Pricing</h2>
+
+        <div class="Cards">
+          <div class="Card">
+            <h3>Starter</h3>
+            <div class="Card__price">$9/mo</div>
+            <p>Basic features for beginners.</p>
+            <button class="Btn Btn--primary">Choose Plan</button>
+          </div>
+
+          <div class="Card">
+            <h3>Pro</h3>
+            <div class="Card__price">$29/mo</div>
+            <p>Advanced tools for professionals.</p>
+            <button class="Btn Btn--primary">Choose Plan</button>
+          </div>
+
+          <div class="Card">
+            <h3>Enterprise</h3>
+            <div class="Card__price">$99/mo</div>
+            <p>Complete solution for businesses.</p>
+            <button class="Btn Btn--primary">Choose Plan</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIGNUP -->
+      <section id="signup">
+        <h2>Sign up</h2>
+
+        <form>
+          <div class="Field">
+            <label>Name</label>
+            <input type="text" placeholder="Your name" />
+          </div>
+
+          <div class="Field">
+            <label>Email</label>
+            <input type="email" placeholder="Your email" />
+          </div>
+
+          <div class="Field">
+            <label>Track</label>
+            <select>
+              <option>Select one</option>
+              <option>Full-Stack</option>
+              <option>Software Engineer</option>
+            </select>
+          </div>
+
+          <button class="Btn Btn--primary">Create Account</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="SiteFooter">
+      Built during CCA Lab Session – Modern UI Edition
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
